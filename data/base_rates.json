@@ -1,0 +1,31 @@
+{
+  "eximRates": {
+    "USDKRW": 1334.8,
+    "EURKRW": 1414.55,
+    "JPYKRW": 821.87,
+    "CNYKRW": 200.51,
+    "GBPKRW": 1695.33,
+    "CADKRW": 925.37,
+    "HKDKRW": 170.22
+  },
+  "liveSnapshot": {
+    "USDKRW": 1333.88,
+    "EURKRW": 1414.35,
+    "JPYKRW": 821.05,
+    "CNYKRW": 199.82,
+    "GBPKRW": 1695.17,
+    "CADKRW": 925.09,
+    "HKDKRW": 170.12
+  },
+  "offset": {
+    "USDKRW": 0.92,
+    "EURKRW": 0.2,
+    "JPYKRW": 0.82,
+    "CNYKRW": 0.69,
+    "GBPKRW": 0.16,
+    "CADKRW": 0.28,
+    "HKDKRW": 0.1
+  },
+  "date": "20261231",
+  "fetchedAt": "2026-12-31T02:13:12.571Z"
+}
